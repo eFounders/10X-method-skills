@@ -90,3 +90,7 @@ We add new skills to this repo in regular drops (see "Always growing" in
 the `README.md`). New skills install the same way. If a skill you already
 installed gets updated, copy it again to the location you chose in step 1
 and restart your session so the change is picked up.
+
+## 5. Want to build with us?
+
+If these frameworks help, the people behind them can too. [Apply to Hexa Start](https://www.hexa.com/start?utm_source=github&utm_medium=setup&utm_campaign=10x-skills) to start a company with us, or [Hexa Sprint](https://www.hexa.com/sprint?utm_source=github&utm_medium=setup&utm_campaign=10x-skills) if you're already building.

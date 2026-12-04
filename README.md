@@ -8,6 +8,8 @@ This repo turns that book into something you can run, not just read: 33 Claude S
 
 Installation instructions → see `SETUP.md`.
 
+> **Building something?** These skills are how we work with founders at Hexa. If you want to build your company with us, [apply to Start](https://www.hexa.com/start?utm_source=github&utm_medium=readme&utm_campaign=10x-skills) (idea to first product) or [apply to Sprint](https://www.hexa.com/sprint?utm_source=github&utm_medium=readme&utm_campaign=10x-skills) (already building, ready to accelerate).
+
 ## What's inside
 
 ### 💡 Idea & Validation
@@ -82,6 +84,16 @@ Installation instructions → see `SETUP.md`.
 ## Why Skills, not a chatbot
 
 A generic AI answer about "how to hire your first engineer" is fine. It's not what got 50+ companies built. Each skill here is grounded in an actual framework from the book — the same scorecard template, the same cofounder question bank, the same pitch deck structure we use with founders in the room. Load the skill, and Claude uses *that*, not a generic best-practice essay.
+
+## Build your company with Hexa
+
+The skills give you our frameworks. The studio gives you the people who wrote them: partners who have built companies before, shared talent, capital and a team working with you every week.
+
+| Where you are | Program | |
+|---|---|---|
+| You want to start a company, with or without an idea | **Hexa Start**: we find the idea and the cofounder with you, then build together from day one | [Apply to Start](https://www.hexa.com/start?utm_source=github&utm_medium=readme&utm_campaign=10x-skills) |
+| You're already building and want to go faster | **Hexa Sprint**: an intensive program for early-stage startups going from 1 to 10 | [Apply to Sprint](https://www.hexa.com/sprint?utm_source=github&utm_medium=readme&utm_campaign=10x-skills) |
+| You'd rather join a startup than start one | **Hexa portfolio jobs**: open roles across our companies | [See the jobs](https://jobs.hexa.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=10x-skills) |
 
 ## Always growing
 
